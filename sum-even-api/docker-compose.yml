@@ -1,0 +1,8 @@
+services:
+  api:
+    build: .
+    container_name: sum-even-api
+    volumes:
+      - ./:/var/www/html
+    ports:
+      - '8000:8000'
